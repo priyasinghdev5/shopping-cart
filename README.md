@@ -77,3 +77,23 @@ While we encourage the use of AI tools as part of the learning process but to en
 3.  **How AI-Generated Code Was Reviewed:** Explain how you reviewed and verified the AI-generated code to ensure its correctness and quality.
 
 Please note, during the technical interview, which will build upon this exercise, we'll focus on your coding abilities and problem-solving skills without the use of AI tools. This will allow us to see your direct approach and thought process.
+
+
+
+
+
+
+## Assumptions
+- Product names are valid
+- Price API is always available
+- Prices don’t change during session
+
+## Design Decisions
+- Kept solution simple (no frameworks)
+- Used in-memory storage
+- External API separated via PriceClient
+- Used BigDecimal for rounding accuracy
+
+## How to Run Tests
+- Use JUnit 5 and Mockito
+- Run via IDE or Maven/Gradle
